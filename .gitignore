@@ -1,0 +1,20 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+# Raw data and generated artifacts
+data/*
+!data/README.md
+outputs/
+models/
+catboost_info/
+figures/final_report/
+figures/xgboost_shap_beeswarm.png
+figures/xgboost_shap_predictor_importance.png
+*.pkl
+*.joblib
